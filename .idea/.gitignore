@@ -1,0 +1,4 @@
+# IntelliJ IDEA 忽略特定文件，而不是整个 .idea 目录
+*.iml
+*.ipr
+*.iws

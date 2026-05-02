@@ -1,0 +1,59 @@
+# Go 相关
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.sum
+*.log
+
+# Web 前端相关
+node_modules/
+dist/
+build/
+.env.local
+.env.*.local
+
+# 环境配置（包含敏感信息）
+.env
+.env.*.local
+
+# 上传的文件
+uploads/
+uploads_tmp/
+
+# IDE 和编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+ehthumbs_vista.db
+
+# 项目缓存
+*.pidb
+*.pdb
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# 备份文件
+*.bak
+*.backup
+*.tmp
+
+# 编译日志
+*.log
